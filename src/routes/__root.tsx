@@ -81,11 +81,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Mythili Sree S | Information Technology Portfolio" },
+      {
+        name: "description",
+        content:
+          "Projects, certifications, internship experience, and campus leadership from Mythili Sree S, B.Tech Information Technology student at KPRIET.",
+      },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Mythili Sree S | Information Technology Portfolio" },
+      {
+        property: "og:description",
+        content:
+          "Explore the projects, cybersecurity learning, and campus leadership of Mythili Sree S, a B.Tech Information Technology student at KPRIET.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },

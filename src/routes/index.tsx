@@ -1,23 +1,34 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Mythili Sree S | Information Technology Portfolio" },
+      {
+        name: "description",
+        content:
+          "Projects, certifications, internship experience, and campus leadership from Mythili Sree S, B.Tech Information Technology student at KPRIET.",
+      },
+      { property: "og:title", content: "Mythili Sree S | Information Technology Portfolio" },
+      {
+        property: "og:description",
+        content:
+          "Explore the projects, cybersecurity learning, and campus leadership of Mythili Sree S, a B.Tech Information Technology student at KPRIET.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <iframe
+      className="portfolio-frame"
+      src="/portfolio.html"
+      title="Mythili Sree S — Information Technology portfolio"
+      loading="eager"
+    />
   );
 }

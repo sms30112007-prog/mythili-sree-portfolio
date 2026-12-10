@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep the deployable portfolio document self-contained in `public/portfolio.html` and make `/` a lightweight preview wrapper so its HTML, CSS, and JavaScript remain framework-free for GitHub Pages.
